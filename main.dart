@@ -1,3 +1,20 @@
+import 'dart:io';
+
 void main(){
-    print("Hello World!");
+
+    List<String> alunos = [];
+    bool cadastrarOutroAluno = true;
+
+    while(cadastrarOutroAluno){
+        print("Informe seu nome:");
+        String? nome = stdin.readLineSync();
+
+        alunos.add(nome);
+
+        print('Deseja cadastrar outro aluno?(S / N)');
+        var respostaUsuario = stdin.readLineSync();
+        cadastrarOutroAluno = respostaUsuario == "S";
+
+    };
+
 }
