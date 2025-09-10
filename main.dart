@@ -2,7 +2,8 @@ import 'dart:io';
 
 void main(){
     int renda = 30000;
-
+    int saldo;
+    
     if (renda >= 1400){
         print("Varejo");
     }
